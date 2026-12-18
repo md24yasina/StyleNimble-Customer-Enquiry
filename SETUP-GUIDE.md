@@ -1,4 +1,4 @@
-# StyleNimble Customer Enquiry Portal v2
+# StyleNimble Connect – Customer Enquiry, Artwork & Approval Management (V2)
 
 ## Included
 - Customer wizard: Customer Details → Fabric → Artwork & Print → Quality & Quantity → Review.
@@ -24,3 +24,7 @@
 
 ## Recommended test
 Submit a dummy enquiry, confirm it appears in the team dashboard, assign a PDS number, set Hold and reason, then set Completed and date. Test Not Converted and verify reason is required. Check an artwork link from a separate browser/device.
+
+
+## Branding
+The website title, customer-facing header, internal dashboard heading and footer use the brand name **StyleNimble Connect**. The GitHub Pages address still contains the GitHub account name; changing the visible brand does not change the URL. A custom company domain (for example, enquiry.yourcompanydomain) can be connected separately if you own the domain.
